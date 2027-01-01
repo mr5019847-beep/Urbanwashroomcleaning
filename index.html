@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Washroom Cleaning Services | Bathroom & House Cleaning Experts in Hyderabad</title>
+  <meta name="description" content="Urban Washroom Cleaning Services offers professional Bathroom Deep Cleaning, Toilet Cleaning, House Cleaning, Kitchen Deep Cleaning, and Post Construction Cleaning in Hyderabad. Call 9000969038." />
+  <meta name="keywords" content="Bathroom Cleaning Services Hyderabad, Bathroom Deep Cleaning Hyderabad, Toilet Cleaning Hyderabad, House Cleaning Services Hyderabad, Home Deep Cleaning Hyderabad, Bathroom Cleaning Experts Hyderabad, Post Construction Cleaning Hyderabad" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Urban Washroom Cleaning Services" />
+  <link rel="canonical" href="https://urbanwashroomcleaning.in/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Urban Washroom Cleaning Services | Bathroom & House Cleaning Experts Hyderabad" />
+  <meta property="og:description" content="Spotless bathrooms and sparkling homes in Hyderabad. Book expert deep cleaning services today." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#f0f5fa',
+              100: '#dce7f3',
+              600: '#163a6b',
+              700: '#102c54',
+              800: '#0b203f',
+              900: '#07152b',
+            },
+            aqua: {
+              50: '#ecfdf9',
+              100: '#d0f9f0',
+              400: '#2dd4bf',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- LocalBusiness Structured Data (JSON-LD SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Urban Washroom Cleaning Services",
+    "description": "Bathroom & House Cleaning Experts in Hyderabad providing deep sanitization, hard water stain removal, kitchen cleaning, and post-construction cleaning.",
+    "telephone": "+919000969038",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R.S Lucky Bazaar, 48, Dwaraka Nagar, Munganoor",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "501505",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "17.3422",
+      "longitude": "78.5997"
+    },
+    "areaServed": "Hyderabad, Telangana",
+    "priceRange": "$$",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "07:00",
+        "closes": "21:00"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Floating Bubbles & Sparkle Animations in Hero */
+    @keyframes floatBubble {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.25;
+      }
+      50% {
+        transform: translateY(-28px) scale(1.08);
+        opacity: 0.55;
+      }
+      100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.25;
+      }
+    }
+    @keyframes pulseSparkle {
+      0%, 100% {
+        transform: scale(0.85) rotate(0deg);
+        opacity: 0.4;
+      }
+      50% {
+        transform: scale(1.2) rotate(18deg);
+        opacity: 0.95;
+      }
+    }
+    .bubble-anim {
+      animation: floatBubble 6s ease-in-out infinite;
+    }
+    .bubble-anim-slow {
+      animation: floatBubble 8.5s ease-in-out infinite 1.5s;
+    }
+    .sparkle-anim {
+      animation: pulseSparkle 3.5s ease-in-out infinite;
+    }
+
+    /* Horizontal Marquee for Cleaning Categories */
+    @keyframes scrollCategories {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: scrollCategories 28s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Animated Booking Button Sheen */
+    .btn-sheen {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-sheen::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
+      transform: skewX(-20deg);
+      animation: sheenSweep 3.5s infinite;
+    }
+    @keyframes sheenSweep {
+      0% { left: -100%; }
+      45%, 100% { left: 160%; }
+    }
+
+    /* Before/After Comparison Slider */
+    .ba-container {
+      position: relative;
+      user-select: none;
+      touch-action: pan-y;
+    }
+    .ba-before-wrapper {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      overflow: hidden;
+      width: 50%;
+    }
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: #ffffff;
+      box-shadow: 0 0 12px rgba(0,0,0,0.45);
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 9999px;
+      background: #0d9488;
+      color: #ffffff;
+      border: 3px solid #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-aqua-500 selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-900 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-navy-700">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-aqua-400"></i>
+          <span>Dwaraka Nagar, Munganoor, Hyderabad</span>
+        </span>
+        <span class="hidden md:flex items-center gap-1.5">
+          <i class="fa-solid fa-clock text-aqua-400"></i>
+          <span>Mon – Sun: 7:00 AM – 9:00 PM</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:9000969038" class="hover:text-aqua-400 transition flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-phone text-aqua-400"></i>
+          <span>+91 9000969038</span>
+        </a>
+        <span class="text-navy-600">|</span>
+        <span class="text-aqua-400 font-semibold">100% Eco-Safe &amp; Stain-Free Guarantee</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-navy-800 to-aqua-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition">
+            <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 4C18 4 8 15.2 8 22C8 27.5228 12.4772 32 18 32C23.5228 32 28 27.5228 28 22C28 15.2 18 4 18 4Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14 23C14 25.2091 15.7909 27 18 27" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M27 7L28 9.5L30.5 10.5L28 11.5L27 14L26 11.5L23.5 10.5L26 9.5L27 7Z" fill="#5eead4"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-extrabold text-sm sm:text-base md:text-lg tracking-tight text-navy-900 leading-tight">
+              URBAN WASHROOM
+            </span>
+            <span class="text-[11px] sm:text-xs font-bold tracking-widest text-aqua-600 uppercase">
+              CLEANING SERVICES
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-navy-800" aria-label="Main Navigation">
+          <a href="#home" class="hover:text-aqua-600 transition py-2">Home</a>
+          <a href="#about" class="hover:text-aqua-600 transition py-2">About Us</a>
+          <a href="#services" class="hover:text-aqua-600 transition py-2">Services</a>
+          <a href="#gallery" class="hover:text-aqua-600 transition py-2">Gallery</a>
+          <a href="#reviews" class="hover:text-aqua-600 transition py-2">Reviews</a>
+          <a href="#contact" class="hover:text-aqua-600 transition py-2">Contact</a>
+        </nav>
+
+        <!-- Header Action Buttons -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="tel:9000969038" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition">
+            <i class="fa-solid fa-phone-volume text-aqua-400"></i>
+            <span>Call Now</span>
+          </a>
+          <a href="https://wa.me/919000969038?text=Hello%20Urban%20Washroom%20Cleaning%20Services!%20I%20would%20like%20to%20enquire%20about%20cleaning%20services." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold shadow-sm transition">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-navy-800 hover:bg-slate-100 focus:outline-none">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">Home</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">About Us</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">Services</a>
+      <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">Gallery</a>
+      <a href="#reviews" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">Reviews</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-navy-800 hover:bg-aqua-50 hover:text-aqua-700">Contact</a>
+      <div class="pt-3 grid grid-cols-2 gap-2.5">
+        <a href="tel:9000969038" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-navy-800 text-white text-sm font-semibold">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+        <a href="https://wa.me/919000969038?text=Hello%20Urban%20Washroom%20Cleaning%20Services!%20I%20would%20like%20to%20book%20a%20cleaning%20service." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3 rounded-xl bg-emerald-600 text-white text-sm font-semibold">
+          <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Hero Banner -->
+  <section id="home" class="relative min-h-[600px] lg:min-h-[680px] flex items-center bg-navy-900 overflow-hidden">
+    <!-- Hero Background Image -->
+    <img
+      src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1920&q=80"
+      onerror="this.onerror=null;this.src='https://placehold.co/1920x900/07152b/14b8a6?text=Urban+Washroom+Cleaning+Services';"
+      alt="Spotless modern luxury bathroom deep cleaned by Urban Washroom Cleaning Services Hyderabad"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-35"
+    />
+    <!-- Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-navy-900/95 via-navy-900/80 to-navy-800/55"></div>
+
+    <!-- Animated Cleaning Bubbles & Sparkle Elements -->
+    <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      <div class="bubble-anim absolute top-16 right-[14%] w-24 h-24 rounded-full border border-aqua-400/30 bg-aqua-400/10 backdrop-blur-xs"></div>
+      <div class="bubble-anim-slow absolute bottom-24 right-[28%] w-36 h-36 rounded-full border border-white/20 bg-white/5"></div>
+      <div class="bubble-anim absolute top-1/3 right-[8%] w-12 h-12 rounded-full bg-aqua-400/20"></div>
+      <svg class="sparkle-anim absolute top-24 left-[52%] w-8 h-8 text-aqua-400" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
+      </svg>
+      <svg class="sparkle-anim absolute bottom-32 left-[44%] w-6 h-6 text-white/70" style="animation-delay: 1.2s;" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
+      </svg>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-aqua-500/20 border border-aqua-400/40 text-aqua-300 text-xs sm:text-sm font-semibold mb-6">
+          <i class="fa-solid fa-sparkles"></i>
+          <span>Hyderabad's Trusted Bathroom &amp; House Cleaning Experts</span>
+        </div>
+
+        <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
+          Professional Deep Cleaning Services for <span class="text-aqua-400">Bathrooms &amp; Homes</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-slate-200 leading-relaxed mb-9 max-w-2xl">
+          Experience spotless bathrooms and beautifully clean homes with our professional cleaning experts in Hyderabad.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="#booking" class="btn-sheen inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-aqua-500 hover:bg-aqua-400 text-navy-900 font-heading font-extrabold text-base shadow-lg shadow-aqua-500/25 transition transform hover:-translate-y-0.5">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>BOOK NOW</span>
+          </a>
+          <a href="tel:9000969038" class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/30 backdrop-blur-sm font-heading font-bold text-base transition">
+            <i class="fa-solid fa-phone-volume text-aqua-400"></i>
+            <span>CALL US: 9000969038</span>
+          </a>
+        </div>
+
+        <!-- Trust Pills -->
+        <div class="mt-10 pt-8 border-t border-white/15 grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs sm:text-sm text-slate-200">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-aqua-500/20 text-aqua-400 flex items-center justify-center"><i class="fa-solid fa-shield-virus"></i></span>
+            <span>99.9% Germ &amp; Scale Removal</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-aqua-500/20 text-aqua-400 flex items-center justify-center"><i class="fa-solid fa-spray-can-sparkles"></i></span>
+            <span>Safe Non-Acidic Formulas</span>
+          </div>
+          <div class="flex items-center gap-2.5 col-span-2 sm:col-span-1">
+            <span class="w-8 h-8 rounded-lg bg-aqua-500/20 text-aqua-400 flex items-center justify-center"><i class="fa-solid fa-user-check"></i></span>
+            <span>Verified Trained Specialists</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Animated Statistics Section (Editable Placeholder Numbers) -->
+  <section aria-label="Company Statistics" class="relative z-10 -mt-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-10">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+        <div class="p-3 rounded-xl bg-slate-50/70">
+          <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-face-smile"></i>
+          </div>
+          <div class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+            <span class="counter" data-target="500">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Happy Customers</p>
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-50/70">
+          <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-broom"></i>
+          </div>
+          <div class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+            <span class="counter" data-target="850">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Cleaning Projects</p>
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-50/70">
+          <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+            <span class="counter" data-target="5">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Years of Experience</p>
+        </div>
+
+        <div class="p-3 rounded-xl bg-slate-50/70">
+          <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+          <div class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+            <span class="counter" data-target="18">0</span>+
+          </div>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Professional Services</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Horizontal Animated Cleaning Categories Strip -->
+  <section aria-label="Cleaning Categories" class="py-12 overflow-hidden bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex items-center justify-between">
+      <span class="text-xs font-bold uppercase tracking-widest text-aqua-700 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-aqua-500 animate-ping"></span>
+        Specialized Cleaning Categories
+      </span>
+      <a href="#services" class="text-xs sm:text-sm font-bold text-navy-800 hover:text-aqua-600 transition">
+        Explore All Services <i class="fa-solid fa-arrow-right ml-1"></i>
+      </a>
+    </div>
+
+    <div class="relative w-full overflow-hidden py-2">
+      <div class="marquee-track gap-4 px-4">
+        <!-- Set 1 -->
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-bath"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Bathroom Cleaning</span>
+        </a>
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-house-chimney"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Home Cleaning</span>
+        </a>
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-kitchen-set"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Kitchen Cleaning</span>
+        </a>
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-soap"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Floor Cleaning</span>
+        </a>
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-building"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Apartment Cleaning</span>
+        </a>
+        <a href="#services" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-helmet-safety"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Post Construction Cleaning</span>
+        </a>
+
+        <!-- Set 2 (Seamless Loop Duplicate) -->
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-bath"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Bathroom Cleaning</span>
+        </a>
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-house-chimney"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Home Cleaning</span>
+        </a>
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-kitchen-set"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Kitchen Cleaning</span>
+        </a>
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-soap"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Floor Cleaning</span>
+        </a>
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-building"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Apartment Cleaning</span>
+        </a>
+        <a href="#services" aria-hidden="true" class="flex items-center gap-3 px-6 py-4 rounded-2xl bg-white border border-slate-200/80 shadow-xs hover:border-aqua-500 hover:shadow-md transition">
+          <span class="w-10 h-10 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center"><i class="fa-solid fa-helmet-safety"></i></span>
+          <span class="font-heading font-bold text-navy-900 whitespace-nowrap">Post Construction Cleaning</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. About Us Section -->
+  <section id="about" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Image Composition -->
+        <div class="lg:col-span-6 reveal">
+          <div class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x650/102c54/ffffff?text=Bathroom+Deep+Cleaning+Experts';"
+              alt="Clean modern bathroom glass shower and tiles in Hyderabad"
+              class="w-full h-[380px] sm:h-[460px] object-cover rounded-3xl shadow-xl"
+            />
+            <!-- Floating Badge -->
+            <div class="absolute -bottom-6 right-4 sm:right-8 bg-navy-900 text-white p-5 sm:p-6 rounded-2xl shadow-2xl border border-navy-700 max-w-xs">
+              <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 rounded-xl bg-aqua-500 text-navy-900 flex items-center justify-center text-xl font-bold shrink-0">
+                  <i class="fa-solid fa-sparkles"></i>
+                </div>
+                <div>
+                  <p class="font-heading font-extrabold text-base sm:text-lg leading-snug">Hygiene First Standard</p>
+                  <p class="text-xs text-slate-300 mt-0.5">Hospital-grade disinfection &amp; zero tile damage</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="lg:col-span-6 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-50 text-aqua-700 font-bold text-xs uppercase tracking-wider mb-3">
+            About Urban Washroom Cleaning Services
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight mb-5">
+            Reliable Bathroom &amp; House Cleaning Experts
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-4">
+            At <strong class="text-navy-900">Urban Washroom Cleaning Services</strong>, we specialize in restoring brilliance, hygiene, and freshness to every corner of your home in Hyderabad. From stubborn hard-water scaling on bathroom tiles and glass partitions to comprehensive residential deep cleaning, our trained specialists deliver meticulous results you can see and feel.
+          </p>
+          <p class="text-slate-600 text-base leading-relaxed mb-7">
+            We combine commercial-grade scrubbing machines, steam sanitization, and surface-safe eco-friendly solutions so your fittings, granite, marble, and woodwork remain protected while every stain, grease spot, and pathogen is eliminated.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 mb-8">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-aqua-600 text-lg mt-0.5"></i>
+              <div>
+                <h3 class="font-heading font-bold text-navy-900 text-sm">Hard Water &amp; Scale Specialists</h3>
+                <p class="text-xs text-slate-600 mt-0.5">Restores chrome taps, showerheads &amp; ceramic tiles.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-aqua-600 text-lg mt-0.5"></i>
+              <div>
+                <h3 class="font-heading font-bold text-navy-900 text-sm">Punctual &amp; Transparent</h3>
+                <p class="text-xs text-slate-600 mt-0.5">On-time doorstep arrival with upfront pricing.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-aqua-600 text-lg mt-0.5"></i>
+              <div>
+                <h3 class="font-heading font-bold text-navy-900 text-sm">Multi-Step Sanitization</h3>
+                <p class="text-xs text-slate-600 mt-0.5">Deep disinfection for washrooms, kitchens &amp; bedrooms.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-aqua-600 text-lg mt-0.5"></i>
+              <div>
+                <h3 class="font-heading font-bold text-navy-900 text-sm">All Across Hyderabad</h3>
+                <p class="text-xs text-slate-600 mt-0.5">Serving apartments, villas &amp; newly constructed homes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#booking" class="px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-heading font-bold text-sm shadow-md transition">
+              Schedule a Visit
+            </a>
+            <a href="tel:9000969038" class="inline-flex items-center gap-2 text-navy-900 font-bold text-sm hover:text-aqua-600 transition">
+              <span class="w-10 h-10 rounded-full bg-aqua-100 text-aqua-700 flex items-center justify-center"><i class="fa-solid fa-phone"></i></span>
+              <span>9000969038</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Why Choose Us Section -->
+  <section class="py-16 lg:py-20 bg-navy-900 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-500/20 text-aqua-300 font-bold text-xs uppercase tracking-wider mb-3">
+          Why Choose Us
+        </span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white">
+          The Urban Washroom Standard of Clean
+        </h2>
+        <p class="text-slate-300 mt-3 text-sm sm:text-base">
+          Every project is backed by trained manpower, modern machinery, and strict quality inspection.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1 -->
+        <div class="reveal group bg-navy-800/90 border border-navy-700 hover:border-aqua-400 rounded-2xl p-7 transition duration-300 hover:-translate-y-1.5">
+          <div class="w-14 h-14 rounded-2xl bg-aqua-500/15 text-aqua-400 group-hover:bg-aqua-500 group-hover:text-navy-900 flex items-center justify-center text-2xl mb-5 transition">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold text-white mb-2.5">Professional Cleaning Experts</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Background-verified, uniformed technicians trained in delicate tile, sanitaryware, and deep home care.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="reveal group bg-navy-800/90 border border-navy-700 hover:border-aqua-400 rounded-2xl p-7 transition duration-300 hover:-translate-y-1.5">
+          <div class="w-14 h-14 rounded-2xl bg-aqua-500/15 text-aqua-400 group-hover:bg-aqua-500 group-hover:text-navy-900 flex items-center justify-center text-2xl mb-5 transition">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold text-white mb-2.5">Advanced Cleaning Equipment</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Single-disc floor scrubbers, wet &amp; dry HEPA vacuums, steam sanitizers, and high-pressure jet washers.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="reveal group bg-navy-800/90 border border-navy-700 hover:border-aqua-400 rounded-2xl p-7 transition duration-300 hover:-translate-y-1.5">
+          <div class="w-14 h-14 rounded-2xl bg-aqua-500/15 text-aqua-400 group-hover:bg-aqua-500 group-hover:text-navy-900 flex items-center justify-center text-2xl mb-5 transition">
+            <i class="fa-solid fa-gem"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold text-white mb-2.5">Quality Cleaning Service</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Detailed 25-point checklist ensuring zero missed corners, spotless grout lines, and streak-free mirrors.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="reveal group bg-navy-800/90 border border-navy-700 hover:border-aqua-400 rounded-2xl p-7 transition duration-300 hover:-translate-y-1.5">
+          <div class="w-14 h-14 rounded-2xl bg-aqua-500/15 text-aqua-400 group-hover:bg-aqua-500 group-hover:text-navy-900 flex items-center justify-center text-2xl mb-5 transition">
+            <i class="fa-solid fa-thumbs-up"></i>
+          </div>
+          <h3 class="font-heading text-xl font-bold text-white mb-2.5">Customer Satisfaction</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Final supervisor walkthrough with you before sign-off to guarantee 100% satisfaction on every service.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Our Cleaning Services Section -->
+  <section id="services" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-100 text-aqua-800 font-bold text-xs uppercase tracking-wider mb-3">
+          Our Cleaning Services
+        </span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+          Complete Bathroom &amp; House Deep Cleaning Solutions
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Choose from specialized washroom restoration or full-home deep cleaning packages tailored for Hyderabad homes.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal">
+        <button type="button" data-service-filter="all" class="service-tab active px-6 py-3 rounded-xl font-heading font-bold text-sm bg-navy-800 text-white shadow-md transition">
+          All Services (18)
+        </button>
+        <button type="button" data-service-filter="bathroom" class="service-tab px-6 py-3 rounded-xl font-heading font-bold text-sm bg-white text-navy-800 border border-slate-200 hover:border-aqua-500 transition">
+          <i class="fa-solid fa-bath text-aqua-600 mr-1.5"></i> Bathroom Cleaning (9)
+        </button>
+        <button type="button" data-service-filter="house" class="service-tab px-6 py-3 rounded-xl font-heading font-bold text-sm bg-white text-navy-800 border border-slate-200 hover:border-aqua-500 transition">
+          <i class="fa-solid fa-house-chimney text-aqua-600 mr-1.5"></i> House Cleaning (9)
+        </button>
+      </div>
+
+      <!-- BATHROOM CLEANING SUBHEADING -->
+      <div id="bathroom-services-group" class="mb-14">
+        <div class="flex items-center gap-3 mb-7">
+          <div class="w-10 h-10 rounded-xl bg-aqua-600 text-white flex items-center justify-center shadow-sm">
+            <i class="fa-solid fa-shower"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-2xl font-extrabold text-navy-900">Bathroom Cleaning Services</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Deep descaling, stain removal &amp; hospital-grade washroom sanitization</p>
+          </div>
+        </div>
+        <div id="bathroom-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+
+      <!-- HOUSE CLEANING SUBHEADING -->
+      <div id="house-services-group">
+        <div class="flex items-center gap-3 mb-7">
+          <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center shadow-sm">
+            <i class="fa-solid fa-house-sparkles"></i>
+          </div>
+          <div>
+            <h3 class="font-heading text-2xl font-extrabold text-navy-900">House Cleaning Services</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Full home, kitchen, floor scrubbing &amp; post-construction deep cleaning</p>
+          </div>
+        </div>
+        <div id="house-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Our Recent Work Gallery & Before/After Transformations -->
+  <section id="gallery" class="py-16 lg:py-24 bg-white border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-100 text-aqua-800 font-bold text-xs uppercase tracking-wider mb-3">
+          Our Recent Work Gallery
+        </span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+          Spotless Results &amp; Before / After Transformations
+        </h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Slide to compare real transformation results and click any project photo for a full-screen preview.
+        </p>
+      </div>
+
+      <!-- Interactive Before & After Transformation Slider -->
+      <div class="mb-14 reveal">
+        <div class="bg-slate-900 rounded-3xl p-5 sm:p-8 shadow-xl">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-aqua-400">Interactive Comparison</span>
+              <h3 class="font-heading text-xl sm:text-2xl font-bold text-white">Before &amp; After Deep Washroom Descaling</h3>
+            </div>
+            <div class="flex gap-2">
+              <button type="button" data-ba-preset="0" class="ba-preset-btn px-4 py-2 rounded-xl text-xs font-bold bg-aqua-500 text-navy-900 transition">
+                Bathroom Tiles &amp; Tub
+              </button>
+              <button type="button" data-ba-preset="1" class="ba-preset-btn px-4 py-2 rounded-xl text-xs font-bold bg-navy-800 text-slate-200 hover:bg-navy-700 transition">
+                Kitchen &amp; Countertop
+              </button>
+            </div>
+          </div>
+
+          <div id="ba-slider" class="ba-container w-full h-[300px] sm:h-[440px] rounded-2xl overflow-hidden cursor-ew-resize relative">
+            <!-- AFTER Image (Base Layer) -->
+            <img
+              id="ba-after-img"
+              src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=85"
+              onerror="this.onerror=null;this.src='https://placehold.co/1400x700/0d9488/ffffff?text=AFTER+Deep+Cleaning';"
+              alt="After professional deep bathroom cleaning"
+              class="w-full h-full object-cover"
+            />
+            <span class="absolute top-4 right-4 px-3.5 py-1.5 rounded-lg bg-aqua-600/95 text-white text-xs font-extrabold tracking-wider uppercase shadow">
+              After Cleaning
+            </span>
+
+            <!-- BEFORE Image (Clipped Overlay Layer) -->
+            <div id="ba-before-wrap" class="ba-before-wrapper">
+              <img
+                id="ba-before-img"
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/1400x700/475569/ffffff?text=BEFORE+Hard+Water+Stains';"
+                alt="Before professional deep bathroom cleaning with hard water stains"
+                class="w-full h-full object-cover max-w-none filter sepia-[0.45] brightness-75 contrast-125"
+              />
+              <span class="absolute top-4 left-4 px-3.5 py-1.5 rounded-lg bg-navy-900/90 text-white text-xs font-extrabold tracking-wider uppercase shadow">
+                Before Cleaning
+              </span>
+            </div>
+
+            <!-- Draggable Handle -->
+            <div id="ba-divider" class="ba-divider">
+              <div class="ba-handle">
+                <i class="fa-solid fa-arrows-left-right text-sm"></i>
+              </div>
+            </div>
+          </div>
+          <p class="text-center text-xs text-slate-400 mt-3">
+            <i class="fa-solid fa-hand-pointer text-aqua-400 mr-1"></i> Drag the center slider left or right to inspect the transformation
+          </p>
+        </div>
+      </div>
+
+      <!-- Gallery Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-8">
+        <button type="button" data-gallery-filter="all" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy-800 text-white transition">All Work</button>
+        <button type="button" data-gallery-filter="Bathroom Deep Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">Bathroom Deep Cleaning</button>
+        <button type="button" data-gallery-filter="Bathroom Floor Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">Bathroom Floor Cleaning</button>
+        <button type="button" data-gallery-filter="Toilet Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">Toilet Cleaning</button>
+        <button type="button" data-gallery-filter="Bathroom Door Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">Bathroom Door Cleaning</button>
+        <button type="button" data-gallery-filter="House Deep Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">House Deep Cleaning</button>
+        <button type="button" data-gallery-filter="Kitchen Cleaning" class="gallery-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 text-navy-800 hover:bg-aqua-100 transition">Kitchen Cleaning</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- 10. Customer Testimonials Section -->
+  <section id="reviews" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-100 text-aqua-800 font-bold text-xs uppercase tracking-wider mb-3">
+            Customer Testimonials
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+            What Hyderabad Homeowners Say
+          </h2>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="flex items-center gap-3">
+          <button id="prev-review" type="button" aria-label="Previous Review" class="w-11 h-11 rounded-xl bg-white border border-slate-200 hover:bg-navy-800 hover:text-white text-navy-900 flex items-center justify-center shadow-xs transition">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button id="next-review" type="button" aria-label="Next Review" class="w-11 h-11 rounded-xl bg-white border border-slate-200 hover:bg-navy-800 hover:text-white text-navy-900 flex items-center justify-center shadow-xs transition">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Review Cards Track -->
+      <div id="reviews-container" class="grid md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- 11 & 12. Booking Section & Contact Details -->
+  <section id="booking" class="py-16 lg:py-24 bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Left: Booking Form -->
+        <div class="lg:col-span-7 bg-white text-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-aqua-100 text-aqua-800 font-bold text-xs uppercase tracking-wider mb-3">
+            Instant Service Booking
+          </span>
+          <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-navy-900 mb-2">
+            Let's Make Your Space Shine!
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mb-7">
+            Fill in your details below to get an instant callback or send your booking directly via WhatsApp.
+          </p>
+
+          <!-- Inline Notification Banner -->
+          <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl text-sm font-medium"></div>
+
+          <form id="booking-form" novalidate class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="customer-name" class="block text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">
+                  Customer Name <span class="text-rose-500">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  required
+                  placeholder="Enter your full name"
+                  class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-aqua-500 focus:ring-2 focus:ring-aqua-500/20 outline-none text-sm transition"
+                />
+              </div>
+
+              <div>
+                <label for="customer-phone" class="block text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">
+                  Phone Number <span class="text-rose-500">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  name="customerPhone"
+                  required
+                  placeholder="e.g. 9000969038"
+                  class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-aqua-500 focus:ring-2 focus:ring-aqua-500/20 outline-none text-sm transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="service-category" class="block text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">
+                Select Cleaning Category <span class="text-rose-500">*</span>
+              </label>
+              <select
+                id="service-category"
+                name="serviceCategory"
+                required
+                class="w-full px-4 py-3.5 rounded-xl border border-slate-300 bg-white focus:border-aqua-500 focus:ring-2 focus:ring-aqua-500/20 outline-none text-sm transition"
+              >
+                <option value="">-- Choose a Cleaning Service --</option>
+                <optgroup label="Bathroom Cleaning Services">
+                  <option value="Bathroom Deep Cleaning">Bathroom Deep Cleaning</option>
+                  <option value="Toilet Cleaning">Toilet Cleaning</option>
+                  <option value="Bathroom Floor Cleaning">Bathroom Floor Cleaning</option>
+                  <option value="Bathroom Tiles Cleaning">Bathroom Tiles Cleaning</option>
+                  <option value="Bathroom Door Cleaning">Bathroom Door Cleaning</option>
+                  <option value="Wash Basin Cleaning">Wash Basin Cleaning</option>
+                  <option value="Hard Water Stain Removal">Hard Water Stain Removal</option>
+                  <option value="Shower Area Cleaning">Shower Area Cleaning</option>
+                  <option value="Bathroom Sanitization">Bathroom Sanitization</option>
+                </optgroup>
+                <optgroup label="House Cleaning Services">
+                  <option value="Complete House Cleaning">Complete House Cleaning</option>
+                  <option value="Kitchen Deep Cleaning">Kitchen Deep Cleaning</option>
+                  <option value="Bedroom Cleaning">Bedroom Cleaning</option>
+                  <option value="Living Room Cleaning">Living Room Cleaning</option>
+                  <option value="Floor Scrubbing">Floor Scrubbing</option>
+                  <option value="Window Cleaning">Window Cleaning</option>
+                  <option value="Newly Constructed House Cleaning">Newly Constructed House Cleaning</option>
+                  <option value="Post Construction Cleaning">Post Construction Cleaning</option>
+                  <option value="Paint, Cement and Sticker Removal">Paint, Cement and Sticker Removal</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div>
+              <label for="customer-address" class="block text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">
+                Address / Locality in Hyderabad <span class="text-rose-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="customer-address"
+                name="customerAddress"
+                required
+                placeholder="Flat/House No., Street, Area, Hyderabad"
+                class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-aqua-500 focus:ring-2 focus:ring-aqua-500/20 outline-none text-sm transition"
+              />
+            </div>
+
+            <div>
+              <label for="customer-message" class="block text-xs font-bold uppercase tracking-wider text-navy-800 mb-2">
+                Message / Preferred Date &amp; Time
+              </label>
+              <textarea
+                id="customer-message"
+                name="customerMessage"
+                rows="3"
+                placeholder="Mention number of bathrooms, BHK size, or preferred slot..."
+                class="w-full px-4 py-3.5 rounded-xl border border-slate-300 focus:border-aqua-500 focus:ring-2 focus:ring-aqua-500/20 outline-none text-sm transition"
+              ></textarea>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5 pt-2">
+              <button
+                type="submit"
+                class="btn-sheen w-full py-4 px-6 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-heading font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2"
+              >
+                <i class="fa-solid fa-paper-plane text-aqua-400"></i>
+                <span>Submit Enquiry</span>
+              </button>
+
+              <button
+                type="button"
+                id="whatsapp-book-btn"
+                class="w-full py-4 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2"
+              >
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span>Book via WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Contact Details & Google Maps -->
+        <div id="contact" class="lg:col-span-5 space-y-6 reveal">
+          <div class="bg-navy-800/90 border border-navy-700 rounded-3xl p-6 sm:p-8">
+            <h3 class="font-heading text-2xl font-extrabold text-white mb-2">
+              Urban Washroom Cleaning Services
+            </h3>
+            <p class="text-aqua-400 text-sm font-semibold mb-6">
+              Bathroom &amp; House Cleaning Experts in Hyderabad
+            </p>
+
+            <div class="space-y-5 text-sm">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-aqua-500/20 text-aqua-400 flex items-center justify-center shrink-0 text-lg">
+                  <i class="fa-solid fa-phone-volume"></i>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400 font-bold">Call / WhatsApp Helpline</p>
+                  <a href="tel:9000969038" class="text-lg font-heading font-extrabold text-white hover:text-aqua-400 transition">
+                    +91 9000969038
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-aqua-500/20 text-aqua-400 flex items-center justify-center shrink-0 text-lg">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400 font-bold">Office Address</p>
+                  <p class="text-slate-200 leading-relaxed mt-0.5">
+                    R.S Lucky Bazaar, 48, Dwaraka Nagar, Munganoor, Hyderabad, Telangana 501505.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-aqua-500/20 text-aqua-400 flex items-center justify-center shrink-0 text-lg">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400 font-bold">Working Hours</p>
+                  <p class="text-slate-200 mt-0.5">Monday – Sunday: 7:00 AM to 9:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 mt-7">
+              <a href="tel:9000969038" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-aqua-500 hover:bg-aqua-400 text-navy-900 font-heading font-extrabold text-sm transition">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+              <a href="https://wa.me/919000969038?text=Hello%20Urban%20Washroom%20Cleaning%20Services!%20I%20need%20a%20quote%20for%20cleaning." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-heading font-extrabold text-sm transition">
+                <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Google Map -->
+          <div class="bg-navy-800 border border-navy-700 rounded-3xl overflow-hidden shadow-lg">
+            <iframe
+              title="Urban Washroom Cleaning Services Location - Dwaraka Nagar, Munganoor, Hyderabad"
+              src="https://maps.google.com/maps?q=Dwaraka%20Nagar,%20Munganoor,%20Hyderabad,%20Telangana%20501505&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-64 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Footer -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-navy-800 pt-16 pb-24 sm:pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-navy-800">
+        <!-- Col 1: Brand & Intro -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-aqua-500 text-navy-900 flex items-center justify-center font-bold text-lg">
+              <i class="fa-solid fa-sparkles"></i>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-white text-sm leading-tight">URBAN WASHROOM</p>
+              <p class="text-[11px] font-bold text-aqua-400 tracking-widest">CLEANING SERVICES</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-5">
+            Hyderabad's trusted specialists for bathroom deep cleaning, hard water stain removal, toilet sanitization, kitchen deep cleaning, and full residential deep cleaning.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="https://wa.me/919000969038" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-emerald-600 text-white flex items-center justify-center transition">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#contact" aria-label="Facebook" class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-aqua-600 text-white flex items-center justify-center transition">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-aqua-600 text-white flex items-center justify-center transition">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="tel:9000969038" aria-label="Call Us" class="w-10 h-10 rounded-xl bg-navy-800 hover:bg-aqua-600 text-white flex items-center justify-center transition">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-aqua-400 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-aqua-400 transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Our Cleaning Services</a></li>
+            <li><a href="#gallery" class="hover:text-aqua-400 transition">Before &amp; After Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-aqua-400 transition">Customer Reviews</a></li>
+            <li><a href="#booking" class="hover:text-aqua-400 transition">Book Now</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Bathroom Cleaning Services -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-4">Bathroom Cleaning</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#services" class="hover:text-aqua-400 transition">Bathroom Deep Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Toilet Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Bathroom Floor &amp; Tiles Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Hard Water Stain Removal</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Wash Basin &amp; Shower Area</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Bathroom Sanitization</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: House Cleaning & Contact -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-4">House Cleaning &amp; Contact</h4>
+          <ul class="space-y-2 text-sm text-slate-400 mb-5">
+            <li><a href="#services" class="hover:text-aqua-400 transition">Complete House Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Kitchen Deep Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Post Construction Cleaning</a></li>
+            <li><a href="#services" class="hover:text-aqua-400 transition">Paint, Cement &amp; Sticker Removal</a></li>
+          </ul>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            <strong class="text-white">Address:</strong> R.S Lucky Bazaar, 48, Dwaraka Nagar, Munganoor, Hyderabad, Telangana 501505.
+          </p>
+          <p class="text-xs text-aqua-400 font-bold mt-2">
+            Phone: +91 9000969038
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="current-year">2027</span> Urban Washroom Cleaning Services. All Rights Reserved.</p>
+        <p>Serving Hyderabad, Secunderabad, Munganoor, Hayathnagar, LB Nagar &amp; Surrounding Areas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 14. Floating WhatsApp & Call Now Action Buttons -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+    <a
+      href="tel:9000969038"
+      aria-label="Call Urban Washroom Cleaning Services"
+      class="group flex items-center gap-2.5 bg-navy-800 hover:bg-navy-700 text-white p-3.5 sm:px-4 sm:py-3 rounded-full shadow-xl border border-navy-600 transition transform hover:scale-105"
+    >
+      <span class="w-8 h-8 rounded-full bg-aqua-500 text-navy-900 flex items-center justify-center">
+        <i class="fa-solid fa-phone-volume text-sm"></i>
+      </span>
+      <span class="hidden sm:inline font-heading font-bold text-xs pr-1">Call 9000969038</span>
+    </a>
+
+    <a
+      href="https://wa.me/919000969038?text=Hello%20Urban%20Washroom%20Cleaning%20Services!%20I%20would%20like%20to%20book%20a%20cleaning%20service."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      class="group flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white p-3.5 sm:px-4 sm:py-3 rounded-full shadow-xl transition transform hover:scale-105"
+    >
+      <span class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+      </span>
+      <span class="hidden sm:inline font-heading font-bold text-xs pr-1">WhatsApp Us</span>
+    </a>
+  </div>
+
+  <!-- Interactive Lightbox Modal for Gallery Preview -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-navy-900/90 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl">
+      <button id="close-lightbox" type="button" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-navy-900/80 hover:bg-navy-900 text-white flex items-center justify-center transition">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[72vh] object-cover" />
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white">
+        <div>
+          <span id="lightbox-cat" class="text-xs font-bold uppercase tracking-wider text-aqua-600"></span>
+          <h4 id="lightbox-title" class="font-heading text-lg sm:text-xl font-extrabold text-navy-900"></h4>
+        </div>
+        <a id="lightbox-book-btn" href="#booking" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-aqua-500 hover:bg-aqua-400 text-navy-900 font-heading font-bold text-sm transition">
+          Book Similar Service
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic & Data -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set dynamic footer year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // 6. Services Data (9 Bathroom + 9 House Cleaning Services)
+      const bathroomServices = [
+        {
+          title: 'Bathroom Deep Cleaning',
+          desc: 'Complete top-to-bottom descaling, scrubbing, stain removal, and steam sanitization of your entire washroom.',
+          img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80',
+          badge: 'Most Popular'
+        },
+        {
+          title: 'Toilet Cleaning',
+          desc: 'Deep stain removal, rim descaling, and hospital-grade antibacterial disinfection for hygienic commodes.',
+          img: 'https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?auto=format&fit=crop&w=800&q=80',
+          badge: 'Hygiene Care'
+        },
+        {
+          title: 'Bathroom Floor Cleaning',
+          desc: 'Machine scrubbing and anti-slip stain removal to eliminate soap scum, yellowing, and slippery buildup.',
+          img: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80',
+          badge: 'Deep Scrub'
+        },
+        {
+          title: 'Bathroom Tiles Cleaning',
+          desc: 'Restores original tile shine and cleans darkened grout lines without damaging glazed or matte finishes.',
+          img: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80',
+          badge: 'Grout Restore'
+        },
+        {
+          title: 'Bathroom Door Cleaning',
+          desc: 'Gentle removal of water splashes, soap marks, and dust from PVC, WPC, glass, and laminated washroom doors.',
+          img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80',
+          badge: 'Detail Finish'
+        },
+        {
+          title: 'Wash Basin Cleaning',
+          desc: 'Polishing ceramic basins, vanity counters, mirrors, and chrome faucets to a crystal-clear, spotless gleam.',
+          img: 'https://images.unsplash.com/photo-1604709177225-055f99402ea3?auto=format&fit=crop&w=800&q=80',
+          badge: 'Mirror Shine'
+        },
+        {
+          title: 'Hard Water Stain Removal',
+          desc: 'Specialized descaling treatment that dissolves stubborn white salt deposits from glass partitions and taps.',
+          img: 'https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?auto=format&fit=crop&w=800&q=80',
+          badge: 'Salt Descaling'
+        },
+        {
+          title: 'Shower Area Cleaning',
+          desc: 'Thorough cleaning of rain showers, glass enclosures, diverters, and drainage channels for fresh water flow.',
+          img: 'https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?auto=format&fit=crop&w=800&q=80',
+          badge: 'Glass & Chrome'
+        },
+        {
+          title: 'Bathroom Sanitization',
+          desc: 'Eco-safe microbial misting and high-touch point disinfection eliminating 99.9% of germs and odors.',
+          img: 'https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=800&q=80',
+          badge: 'Germ-Free'
+        }
+      ];
+
+      const houseServices = [
+        {
+          title: 'Complete House Cleaning',
+          desc: 'End-to-end deep cleaning of bedrooms, living areas, kitchen, bathrooms, balconies, and fixtures.',
+          img: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
+          badge: 'Full Home'
+        },
+        {
+          title: 'Kitchen Deep Cleaning',
+          desc: 'Heavy oil and grease removal from chimneys, stove hobs, exhaust fans, cabinets, tiles, and sink.',
+          img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80',
+          badge: 'Degreasing'
+        },
+        {
+          title: 'Bedroom Cleaning',
+          desc: 'HEPA vacuuming of mattresses, curtains, wardrobes, ceiling fans, lighting fixtures, and under-bed areas.',
+          img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80',
+          badge: 'Dust-Free'
+        },
+        {
+          title: 'Living Room Cleaning',
+          desc: 'Detailed dusting, sofa upholstery vacuuming, TV unit polishing, and sparkling floor sanitization.',
+          img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
+          badge: 'Fresh Living'
+        },
+        {
+          title: 'Floor Scrubbing',
+          desc: 'Mechanical single-disc scrubbing and buffing for vitrified tiles, granite, and marble flooring.',
+          img: 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80',
+          badge: 'Machine Polish'
+        },
+        {
+          title: 'Window Cleaning',
+          desc: 'Streak-free glass pane washing, mesh dusting, and deep vacuuming of sliding window tracks.',
+          img: 'https://images.unsplash.com/photo-1527515545081-5db817172677?auto=format&fit=crop&w=800&q=80',
+          badge: 'Crystal Clear'
+        },
+        {
+          title: 'Newly Constructed House Cleaning',
+          desc: 'Move-in ready deep cleaning removing fine construction dust from every shelf, corner, and fitting.',
+          img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
+          badge: 'Move-In Ready'
+        },
+        {
+          title: 'Post Construction Cleaning',
+          desc: 'Heavy-duty debris dust extraction, floor scrubbing, and sanitization after home renovation work.',
+          img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
+          badge: 'After Renovation'
+        },
+        {
+          title: 'Paint, Cement and Sticker Removal',
+          desc: 'Safe scraping and solvent treatment to remove dried paint drops, cement stains, and protective stickers.',
+          img: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80',
+          badge: 'Scratch-Free'
+        }
+      ];
+
+      function renderServiceCard(service) {
+        const encodedTitle = encodeURIComponent(service.title);
+        return `
+          <article class="group bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition duration-300 flex flex-col">
+            <div class="relative h-52 overflow-hidden bg-slate-200">
+              <img
+                src="${service.img}"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x520/102c54/14b8a6?text=${encodedTitle}';"
+                alt="${service.title} in Hyderabad - Urban Washroom Cleaning Services"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                loading="lazy"
+              />
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-900/85 backdrop-blur-xs text-aqua-300 text-xs font-bold">
+                ${service.badge}
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h4 class="font-heading text-lg font-extrabold text-navy-900 group-hover:text-aqua-600 transition mb-2">
+                  ${service.title}
+                </h4>
+                <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                  ${service.desc}
+                </p>
+              </div>
+              <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <button
+                  type="button"
+                  onclick="selectServiceAndScroll('${service.title.replace(/'/g, "\\'")}')"
+                  class="flex-1 py-2.5 px-4 rounded-xl bg-navy-800 hover:bg-aqua-600 text-white font-heading font-bold text-xs sm:text-sm transition text-center"
+                >
+                  Book Now
+                </button>
+                <a
+                  href="https://wa.me/919000969038?text=Hello%20Urban%20Washroom%20Cleaning%20Services!%20I%20want%20to%20book%20${encodedTitle}."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp for ${service.title}"
+                  class="w-10 h-10 rounded-xl bg-emerald-50 hover:bg-emerald-600 text-emerald-600 hover:text-white flex items-center justify-center transition"
+                >
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      document.getElementById('bathroom-grid').innerHTML = bathroomServices.map(renderServiceCard).join('');
+      document.getElementById('house-grid').innerHTML = houseServices.map(renderServiceCard).join('');
+
+      // Service Tab Filtering
+      const serviceTabs = document.querySelectorAll('.service-tab');
+      const bathroomGroup = document.getElementById('bathroom-services-group');
+      const houseGroup = document.getElementById('house-services-group');
+
+      serviceTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          serviceTabs.forEach(t => {
+            t.classList.remove('bg-navy-800', 'text-white', 'shadow-md');
+            t.classList.add('bg-white', 'text-navy-800', 'border', 'border-slate-200');
+          });
+          tab.classList.add('bg-navy-800', 'text-white', 'shadow-md');
+          tab.classList.remove('bg-white', 'text-navy-800', 'border', 'border-slate-200');
+
+          const filter = tab.dataset.serviceFilter;
+          if (filter === 'all') {
+            bathroomGroup.classList.remove('hidden');
+            houseGroup.classList.remove('hidden');
+          } else if (filter === 'bathroom') {
+            bathroomGroup.classList.remove('hidden');
+            houseGroup.classList.add('hidden');
+          } else {
+            bathroomGroup.classList.add('hidden');
+            houseGroup.classList.remove('hidden');
+          }
+        });
+      });
+
+      // Helper to pre-fill booking form when clicking "Book Now" on any card
+      window.selectServiceAndScroll = function(serviceName) {
+        const selectEl = document.getElementById('service-category');
+        if (selectEl) {
+          selectEl.value = serviceName;
+        }
+        const bookingSection = document.getElementById('booking');
+        if (bookingSection) {
+          bookingSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      };
+
+      // 9. Gallery Data & Interactive Preview
+      const galleryItems = [
+        {
+          category: 'Bathroom Deep Cleaning',
+          title: 'Master Washroom Full Descaling & Steam Sanitization',
+          img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+          category: 'Bathroom Floor Cleaning',
+          title: 'Anti-Skid Ceramic Floor & Grout Scrubbing',
+          img: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+          category: 'Toilet Cleaning',
+          title: 'Sanitaryware Descaling & Germ-Free Disinfection',
+          img: 'https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+          category: 'Bathroom Door Cleaning',
+          title: 'Glass Partition & Waterproof Door Stain Removal',
+          img: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+          category: 'House Deep Cleaning',
+          title: '3BHK Villa Living & Floor Polishing Project',
+          img: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80'
+        },
+        {
+          category: 'Kitchen Cleaning',
+          title: 'Modular Kitchen Chimney & Countertop Degreasing',
+          img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80'
+        }
+      ];
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      function renderGallery(filter = 'all') {
+        const filtered = filter === 'all' ? galleryItems : galleryItems.filter(item => item.category === filter);
+        galleryGrid.innerHTML = filtered.map((item, idx) => `
+          <div class="group relative rounded-2xl overflow-hidden bg-slate-200 h-72 shadow-sm hover:shadow-xl transition cursor-pointer" onclick="openLightbox('${item.img}', '${item.category}', '${item.title.replace(/'/g, "\\'")}')">
+            <img
+              src="${item.img}"
+              onerror="this.onerror=null;this.src='https://placehold.co/900x650/0b203f/2dd4bf?text=${encodeURIComponent(item.category)}';"
+              alt="${item.title}"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/30 to-transparent opacity-90 group-hover:opacity-100 transition flex flex-col justify-end p-6">
+              <span class="text-xs font-bold uppercase tracking-wider text-aqua-400 mb-1">${item.category}</span>
+              <div class="flex items-center justify-between gap-3">
+                <h4 class="font-heading font-bold text-white text-base leading-snug">${item.title}</h4>
+                <span class="w-9 h-9 rounded-full bg-white/20 text-white flex items-center justify-center shrink-0 group-hover:bg-aqua-500 group-hover:text-navy-900 transition">
+                  <i class="fa-solid fa-expand text-xs"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+      renderGallery();
+
+      document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.gallery-filter-btn').forEach(b => {
+            b.classList.remove('bg-navy-800', 'text-white');
+            b.classList.add('bg-slate-100', 'text-navy-800');
+          });
+          btn.classList.add('bg-navy-800', 'text-white');
+          btn.classList.remove('bg-slate-100', 'text-navy-800');
+          renderGallery(btn.dataset.galleryFilter);
+        });
+      });
+
+      // Lightbox Modal Controls
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCat = document.getElementById('lightbox-cat');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxBookBtn = document.getElementById('lightbox-book-btn');
+
+      window.openLightbox = function(img, category, title) {
+        lightboxImg.src = img;
+        lightboxImg.alt = title;
+        lightboxCat.textContent = category;
+        lightboxTitle.textContent = title;
+        lightboxBookBtn.onclick = () => {
+          lightboxModal.classList.add('hidden');
+          window.selectServiceAndScroll(category);
+        };
+        lightboxModal.classList.remove('hidden');
+      };
+
+      document.getElementById('close-lightbox').addEventListener('click', () => {
+        lightboxModal.classList.add('hidden');
+      });
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
+      });
+
+      // Interactive Before & After Slider
+      const baSlider = document.getElementById('ba-slider');
+      const baBeforeWrap = document.getElementById('ba-before-wrap');
+      const baDivider = document.getElementById('ba-divider');
+      const baAfterImg = document.getElementById('ba-after-img');
+      const baBeforeImg = document.getElementById('ba-before-img');
+
+      const baPresets = [
+        {
+          after: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=85',
+          before: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=85'
+        },
+        {
+          after: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=85',
+          before: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=85'
+        }
+      ];
+
+      function updateSliderPosition(clientX) {
+        const rect = baSlider.getBoundingClientRect();
+        let pos = ((clientX - rect.left) / rect.width) * 100;
+        pos = Math.max(5, Math.min(95, pos));
+        baBeforeWrap.style.width = `${pos}%`;
+        baDivider.style.left = `${pos}%`;
+      }
+
+      // Sync inner before image width with container width so image does not squish
+      function syncBeforeImgWidth() {
+        if (baSlider && baBeforeImg) {
+          baBeforeImg.style.width = `${baSlider.offsetWidth}px`;
+        }
+      }
+      syncBeforeImgWidth();
+      window.addEventListener('resize', syncBeforeImgWidth);
+
+      let isDraggingBA = false;
+      baSlider.addEventListener('mousedown', (e) => {
+        isDraggingBA = true;
+        updateSliderPosition(e.clientX);
+      });
+      window.addEventListener('mouseup', () => { isDraggingBA = false; });
+      window.addEventListener('mousemove', (e) => {
+        if (isDraggingBA) updateSliderPosition(e.clientX);
+      });
+      baSlider.addEventListener('touchstart', (e) => {
+        if (e.touches.length) updateSliderPosition(e.touches[0].clientX);
+      }, { passive: true });
+      baSlider.addEventListener('touchmove', (e) => {
+        if (e.touches.length) updateSliderPosition(e.touches[0].clientX);
+      }, { passive: true });
+
+      document.querySelectorAll('.ba-preset-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.ba-preset-btn').forEach(b => {
+            b.classList.remove('bg-aqua-500', 'text-navy-900');
+            b.classList.add('bg-navy-800', 'text-slate-200');
+          });
+          btn.classList.add('bg-aqua-500', 'text-navy-900');
+          btn.classList.remove('bg-navy-800', 'text-slate-200');
+
+          const preset = baPresets[Number(btn.dataset.baPreset)];
+          baAfterImg.src = preset.after;
+          baBeforeImg.src = preset.before;
+        });
+      });
+
+      // 10. Genuine Customer Reviews Slider
+      const reviews = [
+        {
+          name: 'Srinivas Reddy',
+          area: 'Hayathnagar, Hyderabad',
+          service: 'Bathroom Deep Cleaning',
+          text: 'Our washroom tiles and glass partition had heavy hard water scaling for years. Urban Washroom Cleaning Services made them look brand new in just two hours without any harsh acid smell.'
+        },
+        {
+          name: 'Ananya Sharma',
+          area: 'LB Nagar, Hyderabad',
+          service: 'Complete House & Kitchen Cleaning',
+          text: 'Booked their team before our family function. The kitchen chimney degreasing, floor scrubbing, and bathroom sanitization were done with extreme care and punctuality.'
+        },
+        {
+          name: 'Karthik Varma',
+          area: 'Munganoor, Hyderabad',
+          service: 'Post Construction Cleaning',
+          text: 'Very professional staff with proper scrubbing machines. They removed stubborn paint spots, cement dust, and window stickers from our newly constructed duplex cleanly.'
+        },
+        {
+          name: 'Prashanthi Nair',
+          area: 'Vanasthalipuram, Hyderabad',
+          service: '3 Bathrooms Deep Cleaning',
+          text: 'Polite, well-equipped, and thorough. Even the exhaust fans, tap aerators, and door corners were cleaned properly. Highly recommend them for washroom deep cleaning.'
+        }
+      ];
+
+      let reviewIndex = 0;
+      const reviewsContainer = document.getElementById('reviews-container');
+
+      function renderReviews() {
+        const visibleCount = window.innerWidth >= 768 ? 3 : 1;
+        let html = '';
+        for (let i = 0; i < visibleCount; i++) {
+          const r = reviews[(reviewIndex + i) % reviews.length];
+          html += `
+            <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between transition duration-300">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-1 text-amber-400 text-sm">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-aqua-50 text-aqua-700 text-xs font-bold">${r.service}</span>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed italic mb-6">"${r.text}"</p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                <div class="w-10 h-10 rounded-full bg-navy-800 text-aqua-400 font-heading font-extrabold flex items-center justify-center text-sm">
+                  ${r.name.charAt(0)}
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900 text-sm">${r.name}</h4>
+                  <p class="text-xs text-slate-500">${r.area}</p>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+        reviewsContainer.innerHTML = html;
+      }
+      renderReviews();
+      window.addEventListener('resize', renderReviews);
+
+      document.getElementById('next-review').addEventListener('click', () => {
+        reviewIndex = (reviewIndex + 1) % reviews.length;
+        renderReviews();
+      });
+      document.getElementById('prev-review').addEventListener('click', () => {
+        reviewIndex = (reviewIndex - 1 + reviews.length) % reviews.length;
+        renderReviews();
+      });
+
+      // 11. Booking Form Validation & WhatsApp Integration
+      const bookingForm = document.getElementById('booking-form');
+      const feedbackBox = document.getElementById('form-feedback');
+      const whatsappBookBtn = document.getElementById('whatsapp-book-btn');
+
+      function showFormMessage(message, isError = false) {
+        feedbackBox.textContent = message;
+        feedbackBox.classList.remove('hidden', 'bg-rose-50', 'text-rose-700', 'border-rose-200', 'bg-emerald-50', 'text-emerald-800', 'border-emerald-200');
+        if (isError) {
+          feedbackBox.classList.add('bg-rose-50', 'text-rose-700', 'border', 'border-rose-200');
+        } else {
+          feedbackBox.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-200');
+        }
+      }
+
+      function validateBookingFields() {
+        const name = document.getElementById('customer-name').value.trim();
+        const phone = document.getElementById('customer-phone').value.trim();
+        const category = document.getElementById('service-category').value.trim();
+        const address = document.getElementById('customer-address').value.trim();
+        const message = document.getElementById('customer-message').value.trim();
+
+        if (!name || name.length < 2) {
+          showFormMessage('Please enter your full name.', true);
+          return null;
+        }
+        const phoneDigits = phone.replace(/\D/g, '');
+        if (phoneDigits.length < 10) {
+          showFormMessage('Please enter a valid 10-digit mobile number.', true);
+          return null;
+        }
+        if (!category) {
+          showFormMessage('Please select a cleaning category.', true);
+          return null;
+        }
+        if (!address || address.length < 5) {
+          showFormMessage('Please enter your address or locality in Hyderabad.', true);
+          return null;
+        }
+        return { name, phone, category, address, message };
+      }
+
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = validateBookingFields();
+        if (!data) return;
+
+        showFormMessage(`Thank you, ${data.name}! Your booking request for ${data.category} has been received. Our team will call you shortly at ${data.phone}.`, false);
+        bookingForm.reset();
+      });
+
+      whatsappBookBtn.addEventListener('click', () => {
+        const data = validateBookingFields();
+        if (!data) return;
+
+        const waText =
+          `*New Booking Enquiry - Urban Washroom Cleaning Services*%0A` +
+          `*Name:* ${encodeURIComponent(data.name)}%0A` +
+          `*Phone:* ${encodeURIComponent(data.phone)}%0A` +
+          `*Service:* ${encodeURIComponent(data.category)}%0A` +
+          `*Address:* ${encodeURIComponent(data.address)}%0A` +
+          `*Notes:* ${encodeURIComponent(data.message || 'N/A')}`;
+
+        window.open(`https://wa.me/919000969038?text=${waText}`, '_blank', 'noopener,noreferrer');
+      });
+
+      // Scroll Reveal & Animated Statistics Counters
+      const revealEls = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(el => revealObserver.observe(el));
+
+      const counters = document.querySelectorAll('.counter');
+      const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseInt(el.dataset.target, 10);
+          const duration = 1600;
+          const startTime = performance.now();
+
+          function updateCounter(now) {
+            const elapsed = now - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.floor(eased * target);
+            if (progress < 1) {
+              requestAnimationFrame(updateCounter);
+            } else {
+              el.textContent = target;
+            }
+          }
+          requestAnimationFrame(updateCounter);
+          counterObserver.unobserve(el);
+        });
+      }, { threshold: 0.4 });
+      counters.forEach(c => counterObserver.observe(c));
+    });
+  </script>
+</body>
+</html>
